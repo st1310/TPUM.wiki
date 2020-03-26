@@ -8,7 +8,7 @@ Follow [community recommended standards](https://opensource.guide/)
 
 - [x] .gitignore
 - [x] README.md
-- [ ] Repository description
+- [x] Repository description
 - [ ] social preview
 - [x] License
 - [ ]  Code of conduct
